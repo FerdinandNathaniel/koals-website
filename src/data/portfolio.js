@@ -49,7 +49,9 @@ export const portfolioItems = [
     gallery: [
       {
         image: '/portfolio/ig-berlin-science-week-briefs.webp',
-        alt: 'White briefs hand-doodled with "Improbable Research," the Ig logo, tiny stick-figure scenes and the dates of Falling Walls Science Summit (6 November 2026) and Berlin Science Week (8 November 2026)',
+        alt: 'White briefs hand-doodled with "Improbable Research," the Ig logo, tiny stick-figure scenes and the dates of Falling Walls Science Summit (6 November 2026) and Berlin Science Week (8 November 2026) (links to a video)',
+        link: 'https://www.youtube.com/live/BmCgEuQLpBI?t=881s',
+        linkLabel: 'Watch my talk at Falling Walls and my live drawing at the event',
       },
     ],
   },
