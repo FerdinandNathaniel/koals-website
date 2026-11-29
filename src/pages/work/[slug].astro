@@ -17,6 +17,24 @@ const images = item.gallery ?? [{ image: item.image, alt: item.alt }];
 
 <BaseLayout title={item.title}>
   <a href="/" class="back">&larr; Back to work</a>
+  {item.sections ? (
+  <div class="story">
+    <p class="category">{item.category}</p>
+    {item.sections.map((section) => (
+      <section>
+        <p class="description" set:html={section.text} />
+        <div class="thumbs">
+          {section.images.map((img) => (
+            <div class:list={['thumb', { white: item.whiteBackdrop }]}>
+              <img src={img.image} alt={img.alt} />
+              {item.framed && <div class="tint" aria-hidden="true"></div>}
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+  ) : (
   <div class="piece">
     <div class="gallery">
       {images.map((img) => (
@@ -42,6 +60,7 @@ const images = item.gallery ?? [{ image: item.image, alt: item.alt }];
       {item.description && <p class="description" set:html={item.description} />}
     </div>
   </div>
+  )}
 </BaseLayout>
 
 <style>
@@ -69,6 +88,44 @@ const images = item.gallery ?? [{ image: item.image, alt: item.alt }];
       flex-direction: row;
       align-items: flex-start;
     }
+  }
+
+  .story {
+    max-width: 40rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+    padding-bottom: var(--space-16);
+  }
+
+  .story .category {
+    margin-bottom: calc(-1 * var(--space-8));
+  }
+
+  .thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: var(--space-8);
+    margin-top: var(--space-8);
+  }
+
+  .thumb {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    padding: var(--space-4);
+    box-shadow: var(--shadow-paper);
+    border-radius: var(--radius-soft);
+  }
+
+  .thumb.white {
+    background: var(--color-backdrop-white);
+  }
+
+  .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 
   .gallery {

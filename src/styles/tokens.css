@@ -19,6 +19,7 @@
   --color-border: rgba(32, 35, 24, 0.14);
   --color-mount: #fbfaf6;        /* paper mat behind a framed/photographed piece */
   --color-image-tint: var(--color-ink-muted); /* wash over a framed piece's white background */
+  --color-backdrop-white: #ffffff; /* behind logos, which are shown on true white */
   --shadow-paper: 0 14px 24px -10px rgba(32, 35, 24, 0.28), 0 3px 8px -3px rgba(32, 35, 24, 0.16);
 
   /*

@@ -78,4 +78,52 @@ export const portfolioItems = [
       },
     ],
   },
+  {
+    title: 'Logos',
+    category: 'Graphic design',
+    image: '/portfolio/logo-izfc-zebrafish.webp',
+    alt: 'Logo for the 14th International Zebrafish Conference in Suzhou: a zebrafish curled into a ring, made of a DNA helix and traditional Suzhou architecture with red lanterns',
+    slug: 'logos',
+    framed: true,
+    // White behind each logo on the piece's own page (the paper tint goes on top).
+    whiteBackdrop: true,
+    // Each block of text is followed by a small gallery of the logos it mentions.
+    sections: [
+      {
+        text: 'I made this logo for the logo competition of the 2019 International Zebrafish Conference. I entered to win a travel grant, and was happy to be awarded one with this winning design!',
+        images: [
+          {
+            image: '/portfolio/logo-izfc-zebrafish.webp',
+            alt: 'Logo for the 14th International Zebrafish Conference in Suzhou: a zebrafish curled into a ring, made of a DNA helix and traditional Suzhou architecture with red lanterns',
+          },
+        ],
+      },
+      {
+        text: 'Along the way, I\'ve also made logos for several biotech case competitions I\'ve competed in, including this one for the <a href="https://lnkd.in/p/eTVYYqrt" target="_blank" rel="noopener noreferrer">Photonis Science Challenge</a>, for our pitch "Oligolight", and this one for the Kubuqi Award, "DesertGEM". It turns out I like designing logos. It gives me a starting point for the brand I want to build for the slides and pitch.',
+        images: [
+          {
+            image: '/portfolio/logo-oligolight.webp',
+            alt: 'Oligolight logo in blue and grey, with a DNA helix in place of the letter i and the tagline "Diagnostics at the speed of light"',
+          },
+          {
+            image: '/portfolio/logo-desertgem.webp',
+            alt: 'DesertGEM logo: a DNA helix shaped like sand dunes, fading from sand yellow to teal, above the name',
+          },
+        ],
+      },
+      {
+        text: "I've also made a couple for the Igs. For the Ig Nobel Face-to-Face event, I took the name literally and created this one of two Stinkers facing each other. And for the 2026 Ig Nobel Prize ceremony, held in Europe for the first time, I created this one of the Stinker on a raft.",
+        images: [
+          {
+            image: '/portfolio/logo-ig-face-to-face.webp',
+            alt: 'Black ink drawing of two Stinker figures facing each other, framed between two stone pillars with grass above and below',
+          },
+          {
+            image: '/portfolio/logo-ig-raft.webp',
+            alt: 'Ink drawing of the Stinker lying on a log raft, with a red Swiss flag hanging from the mast',
+          },
+        ],
+      },
+    ],
+  },
 ];
